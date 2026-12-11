@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<package 
+xmlns="http://www.idpf.org/2007/opf" 
+xmlns:fo="http://www.w3.org/1999/XSL/Format" 
+xmlns:fb="http://www.gribuser.ru/xml/fictionbook/2.0" 
+xmlns:opf="http://www.idpf.org/2007/opf" 
+xmlns:xlink="http://www.w3.org/1999/xlink" 
+unique-identifier="dcidid" version="2.0">
+
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" 
+xmlns:dcterms="http://purl.org/dc/terms/" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<dc:title>%title%</dc:title>
+<dc:creator opf:file-as="%autor%" opf:role="aut">%autor%</dc:creator>
+</metadata>
+
+<manifest>
+%items%
+</manifest>
+
+<spine toc="ncx">
+%references%
+</spine>
+
+<guide>
+<itemref idref="content0" linear="yes"/>
+</guide>
+</package>
